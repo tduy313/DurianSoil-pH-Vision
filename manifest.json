@@ -1,0 +1,26 @@
+{
+  "name": "DurianSoil pH-Vision",
+  "short_name": "DurianSoil pH",
+  "description": "Ứng dụng đo và phân tích độ pH đất trồng sầu riêng bằng giấy quỳ và thị giác máy tính.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ecfdf5",
+  "theme_color": "#059669",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
